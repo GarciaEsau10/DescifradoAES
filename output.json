@@ -1,0 +1,11 @@
+{
+  "nombre": "Juan Pérez",
+  "edad": 30,
+  "ciudad": "Ciudad de México",
+  "esEstudiante": false,
+  "cursos": [
+    "Historia",
+    "Matemáticas",
+    "Programación"
+  ]
+}
